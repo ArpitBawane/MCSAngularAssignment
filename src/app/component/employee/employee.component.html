@@ -1,0 +1,88 @@
+<div class="dialog-container">
+
+  <div class="header">
+    <div class="title">
+      <mat-icon>badge</mat-icon>
+      Employee Profile
+    </div>
+    <button mat-icon-button (click)="close()">
+      <mat-icon>close</mat-icon>
+    </button>
+  </div>
+
+  <form [formGroup]="employeeForm" class="form">
+
+    <div class="scroll">
+
+      <div class="avatar">
+        <mat-icon>person</mat-icon>
+      </div>
+
+      <div class="grid">
+
+        <!-- <mat-form-field appearance="fill">
+          <mat-label>Employee ID</mat-label>
+          <input matInput formControlName="empId">
+          <mat-error *ngIf="submitted && f['empId']?.errors">Employee ID required</mat-error>
+        </mat-form-field> -->
+
+        <mat-form-field appearance="fill">
+          <mat-label>Name</mat-label>
+          <input matInput formControlName="empName">
+          <mat-error *ngIf="submitted && f['empName']?.errors?.['required']">Name required</mat-error>
+          <mat-error *ngIf="submitted && f['empName']?.errors?.['pattern']">Only alphabets allowed</mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="fill">
+          <mat-label>Aadhaar</mat-label>
+          <input matInput maxlength="12" (input)="numbersOnly($event)" formControlName="adhar">
+          <mat-error *ngIf="submitted && f['adhar']?.errors?.['required']">Aadhaar required</mat-error>
+          <mat-error *ngIf="submitted && f['adhar']?.errors?.['pattern']">Must be exactly 12 digits</mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="fill">
+          <mat-label>Email</mat-label>
+          <input matInput formControlName="email">
+          <mat-error *ngIf="submitted && f['email']?.errors?.['email']">Invalid email</mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="fill">
+          <mat-label>Phone</mat-label>
+          <input matInput maxlength="10" (input)="numbersOnly($event)" formControlName="phone">
+          <mat-error *ngIf="submitted && f['phone']?.errors?.['required']">Phone required</mat-error>
+          <mat-error *ngIf="submitted && f['phone']?.errors?.['pattern']">Must be 10 digits</mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="fill">
+          <mat-label>Gender</mat-label>
+          <input matInput formControlName="gender">
+          <mat-error *ngIf="submitted && f['gender']?.errors">Gender required</mat-error>
+        </mat-form-field>
+
+        <mat-form-field appearance="fill">
+          <mat-label>State</mat-label>
+          <input matInput formControlName="state">
+        </mat-form-field>
+
+        <mat-form-field appearance="fill">
+          <mat-label>Country</mat-label>
+          <input matInput formControlName="country">
+        </mat-form-field>
+
+        <mat-form-field appearance="fill" class="full">
+          <mat-label>Address</mat-label>
+          <textarea rows="3" matInput formControlName="address"></textarea>
+        </mat-form-field>
+
+      </div>
+    </div>
+
+    <div class="actions">
+      <button mat-raised-button color="primary" (click)="submit()" [disabled]="employeeForm.invalid">
+        Save
+      </button>
+      <button mat-stroked-button (click)="close()">Cancel</button>
+    </div>
+
+  </form>
+</div>
