@@ -1,0 +1,29 @@
+.home-container { padding: 16px; }
+
+.toolbar-row { display:flex; justify-content:flex-start; margin-bottom:14px; }
+
+.search-box { width: 260px; }
+
+.add-btn {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  border-radius: 30px;
+  padding: 10px 22px;
+  font-weight: 600;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.table-container { background:#fff; border-radius:12px; padding:8px; }
+
+.table-scroll { overflow:auto; max-height:68vh; }
+
+.emp-table { width:100%; min-width:900px; border-collapse:separate; border-spacing:0; font-size:14px; }
+
+.emp-table th { background: linear-gradient(180deg, #f7f9fc, #eef2f7); color:#2c2c2c; font-weight:600; padding:14px; position:sticky; top:0; border-bottom:1px solid #ddd; }
+
+.emp-table td { padding:13px 14px; color:#444; vertical-align:top; border-bottom:1px solid #f0f0f0; word-break:break-word; }
+
+.emp-table tr.mat-row:nth-child(even) { background-color:#fafbfe; }
+
+.emp-table tr.mat-row:hover { background-color:#eef5ff; transition: background 0.2s ease-in-out; }

@@ -1,0 +1,12 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(255,120,120,0.7), transparent 40%),  /* red */
+    radial-gradient(circle at 75% 25%, rgba(255,200,120,0.7), transparent 45%),  /* orange */
+    radial-gradient(circle at 40% 65%, rgba(120,255,180,0.7), transparent 50%),  /* green */
+    radial-gradient(circle at 85% 80%, rgba(120,180,255,0.7), transparent 55%),  /* blue */
+    radial-gradient(circle at 55% 40%, rgba(220,140,255,0.6), transparent 50%),  /* purple */
+    linear-gradient(135deg, #fff5f5, #fef9ff);
+  background-size: cover;
+}
